@@ -10,11 +10,4 @@ My main project is **ChirpQuiz**, a free and ad-free app for learning bird songs
 * **The Data:** I like diving into open biodiversity databases to make the app as accurate and educational as possible.
 
 **Give it a try:**
-<p align="center">
-  <a href="https://apps.apple.com/app/chirpquiz/id6755439517">
-    <img src="https://img.shields.io/badge/App_Store-000000?style=for-the-badge&logo=apple&logoColor=white" />
-  </a>
-  <a href="https://play.google.com/store/apps/details?id=com.birdapp.quiz">
-    <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" />
-  </a>
-</p>
+>  🌍 [Discover ChirpQuiz](https://julien-levarlet.github.io/landing_page/en.html)
